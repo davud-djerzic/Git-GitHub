@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+<h1>Moje Ime</h1>
+<nav>
+<a href="#about">O meni</a>
+<a href="#projects">Projekti</a>
+<a href="#contact">Kontakt</a>
+</nav>
+</header>
+
+
+<section id="about">
+<h2>O meni</h2>
+<p>Zdravo! Ja sam developer i student. Ovdje je moj portfolio sa HTML, CSS i JS.</p>
+</section>
+
+
+<section id="projects">
+<h2>Projekti</h2>
+<input type="text" id="projectInput" placeholder="Dodaj novi projekat">
+<button id="addProjectBtn">Dodaj</button>
+<ul id="projectList"></ul>
+</section>
+
+
+<section id="contact">
+<h2>Kontakt</h2>
+<form id="contactForm">
+<input type="text" id="name" placeholder="Ime" required>
+<input type="email" id="email" placeholder="Email" required>
+<textarea id="message" placeholder="Poruka" required></textarea>
+<button type="submit">Pošalji</button>
+</form>
+<p id="formMsg"></p>
+</section>
+
+
+<footer>
+&copy; 2025 | Moje ime
+</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
